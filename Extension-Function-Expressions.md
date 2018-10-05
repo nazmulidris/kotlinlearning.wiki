@@ -1,4 +1,5 @@
-Watch [this video](https://youtu.be/A2LukgT2mKc?t=1020) by Jake Wharton explaining what this is.
+- Watch [this video](https://youtu.be/A2LukgT2mKc?t=1020) by Jake Wharton explaining what this is.
+- Great [stackoverflow discussion](https://stackoverflow.com/q/47329716/2085356) on this as well.
 
 Extension Function Expressions combine:
 1. **Extension functions** - Functions added to a type w/out modifying the original
