@@ -1,9 +1,9 @@
 Watch [this video](https://youtu.be/A2LukgT2mKc?t=1020) by Jake Wharton explaining what this is.
 
 Extension Function Expressions combine:
-1. Extension functions - Functions added to a type w/out modifying the original
-1. Function expressions - Undeclared function bodies used as an expression (data)
-1. High order functions - A function that takes a function or returns a function 
+1. **Extension functions** - Functions added to a type w/out modifying the original
+1. **Function expressions** - Undeclared function bodies used as an expression (data)
+1. **High order functions** - A function that takes a function or returns a function 
 
 Here's an unsophisticated example of using the 3 things above. This is a simple extension function that allows a List of Strings to be filtered.
 
