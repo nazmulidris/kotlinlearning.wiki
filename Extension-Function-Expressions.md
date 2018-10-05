@@ -37,3 +37,7 @@ fun <T> List<T>.filter(allow: T.() -> Boolean): List<T>{
     return newList;
 }
 ```
+Notes:
+1. `allow: T.() -> Boolean` is used instead of `allow: (T) -> Boolean` (in the unsophisticated eg). The `T.` means that the function expression is an extension function of `T` itself!
+1. Given the change above, the `if (item.allow()) { newList.add(item) }` statement is used instead of `if (allow(item)) { newList.add(item) }` (in the unsophisticated eg).
+
