@@ -1,1 +1,1 @@
-[[Kotlin Function Expressions]]
+[[Extension Function Expressions]]
