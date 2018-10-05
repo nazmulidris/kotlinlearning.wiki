@@ -5,7 +5,8 @@ Extension Function Expressions combine:
 1. **Function expressions** - Undeclared function bodies used as an expression (data)
 1. **High order functions** - A function that takes a function or returns a function 
 
-Here's an unsophisticated example of using the 3 things above. This is a simple extension function that allows a List of Strings to be filtered.
+Here's an unsophisticated example of using the 3 things above. This is a simple extension function that allows a List of Strings to be filtered
+[Run the code in the Kotlin playground](https://play.kotlinlang.org/#eyJ2ZXJzaW9uIjoiMS4zLVJDIiwicGxhdGZvcm0iOiJqYXZhIiwiYXJncyI6IiIsIm5vbmVNYXJrZXJzIjp0cnVlLCJ0aGVtZSI6ImlkZWEiLCJmb2xkZWRCdXR0b24iOnRydWUsInJlYWRPbmx5IjpmYWxzZSwiY29kZSI6ImZ1biBtYWluKCkge1xuICAgIHZhbCBkYXRhID0gbGlzdE9mKFwibW9ua2V5XCIsIFwiZG9ua2V5XCIsIFwiYmFuYW5hXCIsIFwiYXBwbGVcIilcbiAgICBwcmludGxuKGRhdGEuZmlsdGVyeyBpdC5zdGFydHNXaXRoKFwiYlwiKX0pXG59XG5cbmZ1biA8VD4gTGlzdDxUPi5maWx0ZXIoYWxsb3c6IChUKSAtPiBCb29sZWFuKTogTGlzdDxUPntcbiAgICB2YWwgbmV3TGlzdCA9IEFycmF5TGlzdDxUPigpXG4gICAgZm9yKCBpdGVtIGluIHRoaXMgKXtcbiAgICAgICAgaWYgKGFsbG93KGl0ZW0pKSB7IG5ld0xpc3QuYWRkKGl0ZW0pIH1cbiAgICB9XG4gICAgcmV0dXJuIG5ld0xpc3Q7XG59In0=).
 
 ```kotlin
 fun main() {
@@ -21,7 +22,8 @@ fun <T> List<T>.filter(allow: (T) -> Boolean): List<T>{
     return newList;
 }
 ```
-Here's the sophisticated version of this leveraging Extension Function Expressions! [Get the code in the playground](https://play.kotlinlang.org/#eyJ2ZXJzaW9uIjoiMS4zLVJDIiwicGxhdGZvcm0iOiJqYXZhIiwiYXJncyI6IiIsIm5vbmVNYXJrZXJzIjp0cnVlLCJ0aGVtZSI6ImlkZWEiLCJmb2xkZWRCdXR0b24iOnRydWUsInJlYWRPbmx5IjpmYWxzZSwiY29kZSI6ImZ1biBtYWluKCkge1xuICAgIHZhbCBkYXRhID0gbGlzdE9mKFwibW9ua2V5XCIsIFwiZG9ua2V5XCIsIFwiYmFuYW5hXCIsIFwiYXBwbGVcIilcbiAgICBwcmludGxuKGRhdGEuZmlsdGVyeyBzdGFydHNXaXRoKFwibVwiKX0gKVxufVxuXG5mdW4gPFQ+IExpc3Q8VD4uZmlsdGVyKGFsbG93OiBULigpIC0+IEJvb2xlYW4pOiBMaXN0PFQ+e1xuICAgIHZhbCBuZXdMaXN0ID0gQXJyYXlMaXN0PFQ+KClcbiAgICBmb3IoIGl0ZW0gaW4gdGhpcyApe1xuICAgICAgICBpZiAoaXRlbS5hbGxvdygpKSB7IG5ld0xpc3QuYWRkKGl0ZW0pIH1cbiAgICB9XG4gICAgcmV0dXJuIG5ld0xpc3Q7XG59In0=).
+Here's the sophisticated version of this leveraging Extension Function Expressions!
+[Run the code in the Kotlin playground](https://play.kotlinlang.org/#eyJ2ZXJzaW9uIjoiMS4zLVJDIiwicGxhdGZvcm0iOiJqYXZhIiwiYXJncyI6IiIsIm5vbmVNYXJrZXJzIjp0cnVlLCJ0aGVtZSI6ImlkZWEiLCJmb2xkZWRCdXR0b24iOnRydWUsInJlYWRPbmx5IjpmYWxzZSwiY29kZSI6ImZ1biBtYWluKCkge1xuICAgIHZhbCBkYXRhID0gbGlzdE9mKFwibW9ua2V5XCIsIFwiZG9ua2V5XCIsIFwiYmFuYW5hXCIsIFwiYXBwbGVcIilcbiAgICBwcmludGxuKGRhdGEuZmlsdGVyeyBzdGFydHNXaXRoKFwibVwiKX0gKVxufVxuXG5mdW4gPFQ+IExpc3Q8VD4uZmlsdGVyKGFsbG93OiBULigpIC0+IEJvb2xlYW4pOiBMaXN0PFQ+e1xuICAgIHZhbCBuZXdMaXN0ID0gQXJyYXlMaXN0PFQ+KClcbiAgICBmb3IoIGl0ZW0gaW4gdGhpcyApe1xuICAgICAgICBpZiAoaXRlbS5hbGxvdygpKSB7IG5ld0xpc3QuYWRkKGl0ZW0pIH1cbiAgICB9XG4gICAgcmV0dXJuIG5ld0xpc3Q7XG59In0=).
 
 ```kotlin
 fun main() {
