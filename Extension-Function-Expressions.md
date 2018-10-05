@@ -21,7 +21,7 @@ fun <T> List<T>.filter(allow: (T) -> Boolean): List<T>{
     return newList;
 }
 ```
-Here's the sophisticated version of this leveraging Extension Function Expressions!
+Here's the sophisticated version of this leveraging Extension Function Expressions! [Get the code in the playground](https://play.kotlinlang.org/#eyJ2ZXJzaW9uIjoiMS4zLVJDIiwicGxhdGZvcm0iOiJqYXZhIiwiYXJncyI6IiIsIm5vbmVNYXJrZXJzIjp0cnVlLCJ0aGVtZSI6ImlkZWEiLCJmb2xkZWRCdXR0b24iOnRydWUsInJlYWRPbmx5IjpmYWxzZSwiY29kZSI6ImZ1biBtYWluKCkge1xuICAgIHZhbCBkYXRhID0gbGlzdE9mKFwibW9ua2V5XCIsIFwiZG9ua2V5XCIsIFwiYmFuYW5hXCIsIFwiYXBwbGVcIilcbiAgICBwcmludGxuKGRhdGEuZmlsdGVyeyBzdGFydHNXaXRoKFwibVwiKX0gKVxufVxuXG5mdW4gPFQ+IExpc3Q8VD4uZmlsdGVyKGFsbG93OiBULigpIC0+IEJvb2xlYW4pOiBMaXN0PFQ+e1xuICAgIHZhbCBuZXdMaXN0ID0gQXJyYXlMaXN0PFQ+KClcbiAgICBmb3IoIGl0ZW0gaW4gdGhpcyApe1xuICAgICAgICBpZiAoaXRlbS5hbGxvdygpKSB7IG5ld0xpc3QuYWRkKGl0ZW0pIH1cbiAgICB9XG4gICAgcmV0dXJuIG5ld0xpc3Q7XG59In0=).
 
 ```kotlin
 fun main() {
