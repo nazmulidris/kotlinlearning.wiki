@@ -11,7 +11,7 @@ Here's an unsophisticated example of using the 3 things above. This is a simple 
 ```kotlin
 fun main() {
     val data = listOf("monkey", "donkey", "banana", "apple")
-    println(data.filter{ it.startsWith("b")})
+    println( data.filter{ it.startsWith("b") } )
 }
 
 fun <T> List<T>.filter(allow: (T) -> Boolean): List<T>{
@@ -28,7 +28,7 @@ Here's the sophisticated version of this leveraging Extension Function Expressio
 ```kotlin
 fun main() {
     val data = listOf("monkey", "donkey", "banana", "apple")
-    println(data.filter{ startsWith("m")} )
+    println( data.filter{ startsWith("m") } )
 }
 
 fun <T> List<T>.filter(allow: T.() -> Boolean): List<T>{
