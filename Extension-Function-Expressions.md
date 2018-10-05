@@ -1,0 +1,39 @@
+Watch [this video](https://youtu.be/A2LukgT2mKc?t=1020) by Jake Wharton explaining what this is.
+
+Extension Function Expressions combine:
+1. Extension functions - Functions added to a type w/out modifying the original
+1. Function expressions - Undeclared function bodies used as an expression (data)
+1. High order functions - A function that takes a function or returns a function 
+
+Here's an unsophisticated example of using the 3 things above. This is a simple extension function that allows a List of Strings to be filtered.
+
+```kotlin
+fun main() {
+    val data = listOf("monkey", "donkey", "banana", "apple")
+    println(data.filter{ it.startsWith("b")})
+}
+
+fun <T> List<T>.filter(allow: (T) -> Boolean): List<T>{
+    val newList = ArrayList<T>()
+    for( item in this ){
+        if (allow(item)) { newList.add(item) }
+    }
+    return newList;
+}
+```
+Here's the sophisticated version of this leveraging Extension Function Expressions!
+
+```kotlin
+fun main() {
+    val data = listOf("monkey", "donkey", "banana", "apple")
+    println(data.filter{ startsWith("m")} )
+}
+
+fun <T> List<T>.filter(allow: T.() -> Boolean): List<T>{
+    val newList = ArrayList<T>()
+    for( item in this ){
+        if (item.allow()) { newList.add(item) }
+    }
+    return newList;
+}
+```
