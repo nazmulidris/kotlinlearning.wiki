@@ -141,7 +141,7 @@ public inline fun <T : AutoCloseable?, R> T.use(block: (T) -> R): R {
 }
 ```
 
-Example of using this is shown below. When the return executes in the lambda, it returns from the function that the lambda was called from (not just the lambda block itself).
+Example of using this is shown below. When the return executes in the lambda, it returns from the function in which the lambda was called from (not just the lambda block itself).
 
 ```kotlin
 fun readFirstLineFromFile(path: String): String {
