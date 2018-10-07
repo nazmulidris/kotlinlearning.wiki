@@ -1,8 +1,8 @@
 # Lambdas and higher order functions
 
-The Manning book [Kotlin in Action, Ch 5](https://livebook.manning.com#!/book/kotlin-in-action/chapter-5/point-3287-1-1-0) has a fantastic overview of lambdas.
+The Manning book [Kotlin in Action, Ch 5](https://livebook.manning.com#!/book/kotlin-in-action/chapter-5/) has a fantastic deep dive into lambdas.
 
-Here's an overly complex example of a calculator function that has 2 plugins (add and subtract), built using higher order functions.
+Here's an overly complex example of a calculator function that has 2 plugins (add and subtract), built using higher order functions. [Kotlin in Action, Ch 8](https://livebook.manning.com/#!/book/kotlin-in-action/chapter-8/) has a great deep dive into higher order functions.
 
 ```kotlin
 run {
