@@ -1,3 +1,27 @@
+# Lambdas
+
+The Manning book [Kotlin in Action, Ch 5](https://livebook.manning.com#!/book/kotlin-in-action/chapter-5/point-3287-1-1-0) has a fantastic overview of lambdas.
+
+Here's an overly complex example of a calculator function that has 2 plugins (add and subtract).
+
+```kotlin
+run {
+    val plusPlugin: (Int, Int) -> Int = { x, y -> x + y }
+    val minusPlugin: (Int, Int) -> Int = { x, y -> x - y }
+    val calc: (Int, Int, (Int, Int) -> Int) -> Int =
+            { x, y, plugin ->
+                val value = plugin(x, y)
+                println(value)
+                value
+            }
+    calc(1, 2, plusPlugin)
+    calc(10, 5, minusPlugin)
+    "calculator"
+}
+```
+
+# Extension Functions and Lambdas
+
 - Watch [this video](https://youtu.be/A2LukgT2mKc?t=1020) by Jake Wharton explaining what this is.
 - Great [stackoverflow discussion](https://stackoverflow.com/q/47329716/2085356) on this as well.
 
