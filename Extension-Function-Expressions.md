@@ -141,7 +141,7 @@ public inline fun <T : AutoCloseable?, R> T.use(block: (T) -> R): R {
 }
 ```
 
-Example of using this is shown below. When the return executes in the lambda, it returns from the function in which the lambda was called from (not just the lambda block itself). Note that the return from the outer function is possible only if the function that takes the lambda as an argument is inlined.
+Example of using this is shown below. When the return executes in the lambda, it returns from the function in which the lambda was called from (not just the lambda block itself). Note that the return from the outer function is possible only if the function that takes the lambda as an argument is inlined. More information on when to inline extension functions in [Kotlin in Action, Ch 8](https://livebook.manning.com/#!/book/kotlin-in-action/chapter-8/132). Basically its best to include a function extension that accepts lambdas (IntelliJ IDEA has hints that help with this).
 
 ```kotlin
 fun readFirstLineFromFile(path: String): String {
