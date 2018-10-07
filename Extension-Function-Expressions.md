@@ -77,26 +77,6 @@ Notes:
 
 ## Example 2
 
-```kotlin
-inline fun snack(view: View,
-                 text: String = "",
-                 duration: Int = Snackbar.LENGTH_SHORT,
-                 functor: Snackbar.() -> Unit) {
-    val snackbar: Snackbar = Snackbar.make(view, text, duration)
-    snackbar.functor()
-    snackbar.show()
-}
-```
-
-```kotlin
-snack(fragmentContainer) {
-    setText(R.string.message_making_api_call_getCurrentPlace)
-    duration = Snackbar.LENGTH_SHORT
-}
-```
-
-## Example 3
-
 The following example shows a toast, and allows the creation of a simple DSL syntax for creating the toast. And there's no way to forget calling `show()` once it's created!
 
 ```kotlin
@@ -116,5 +96,27 @@ Example of using the function above (with simple DSL syntax for making the toast
 toast(fragment.getParentActivity()) {
     setText(R.string.message_cant_make_autocomplete_request_if_location_is_null)
     duration = Toast.LENGTH_LONG
+}
+```
+
+## Example 3
+
+Very similar to Example 2, but this is for showing a Snackbar. Again, there's no way to forget calling `show()` once the Snackbar has been created.
+
+```kotlin
+inline fun snack(view: View,
+                 text: String = "",
+                 duration: Int = Snackbar.LENGTH_SHORT,
+                 functor: Snackbar.() -> Unit) {
+    val snackbar: Snackbar = Snackbar.make(view, text, duration)
+    snackbar.functor()
+    snackbar.show()
+}
+```
+
+```kotlin
+snack(fragmentContainer) {
+    setText(R.string.message_making_api_call_getCurrentPlace)
+    duration = Snackbar.LENGTH_SHORT
 }
 ```
