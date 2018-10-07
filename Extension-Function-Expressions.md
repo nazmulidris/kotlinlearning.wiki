@@ -114,6 +114,7 @@ inline fun snack(view: View,
 }
 ```
 
+How the function above might be used.
 ```kotlin
 snack(fragmentContainer) {
     setText(R.string.message_making_api_call_getCurrentPlace)
