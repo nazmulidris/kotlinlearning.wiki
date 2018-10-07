@@ -88,6 +88,13 @@ inline fun snack(view: View,
 }
 ```
 
+```kotlin
+snack(fragmentContainer) {
+    setText(R.string.message_making_api_call_getCurrentPlace)
+    duration = Snackbar.LENGTH_SHORT
+}
+```
+
 ## Example 3
 
 ```kotlin
@@ -99,5 +106,12 @@ inline fun toast(context: Context,
     val toast: Toast = Toast.makeText(context, text, duration)
     toast.functor()
     toast.show()
+}
+```
+
+```kotlin
+toast(fragment.getParentActivity()) {
+    setText(R.string.message_cant_make_autocomplete_request_if_location_is_null)
+    duration = Toast.LENGTH_LONG
 }
 ```
