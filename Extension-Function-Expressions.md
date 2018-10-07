@@ -101,7 +101,7 @@ toast(fragment.getParentActivity()) {
 
 ## Example 3
 
-Very similar to Example 2, but this is for showing a Snackbar. Again, there's no way to forget calling `show()` once the Snackbar has been created.
+Very similar to Example 2, but this is for showing a Snackbar. Again, there's no way to forget calling `show()` after the Snackbar has been created.
 
 ```kotlin
 inline fun snack(view: View,
