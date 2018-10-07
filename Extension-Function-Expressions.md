@@ -155,3 +155,16 @@ Notes:
 - When the return executes in the lambda, it returns from the function in which the lambda was called from (not just the lambda block itself). 
 - The return from the outer function is possible only if the function that takes the lambda as an argument is inlined. 
 - More information on when to inline extension functions in [Kotlin in Action, Ch 8](https://livebook.manning.com/#!/book/kotlin-in-action/chapter-8/132). Basically its best to include a function extension that accepts lambdas (IntelliJ IDEA has hints that help with this).
+
+You can write a local return from a lambda expression as well. A local return in a lambda is similar to a break expression in a for loop. It stops the execution of the lambda and continues execution of the code from which the lambda was invoked. To distinguish a local return from a non-local one, you use labels. You can label a lambda expression from which you want to return, and then refer to this label after the return keyword.
+
+```kotlin
+data class Person(val name: String, val age: Int)
+val people = listOf(Person("Alice", 29), Person("Bob", 31))
+fun lookForAlice(people: List<Person>) {
+    people.forEach label@{
+        if (it.name == "Alice") return@label
+    }
+    println("Alice might be somewhere")
+}
+```
