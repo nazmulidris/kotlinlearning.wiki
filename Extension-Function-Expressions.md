@@ -97,8 +97,9 @@ snack(fragmentContainer) {
 
 ## Example 3
 
-```kotlin
+The following example shows a toast, and allows the creation of a simple DSL syntax for creating the toast. And there's no way to forget calling `show()` once it's created!
 
+```kotlin
 inline fun toast(context: Context,
                  text: String = "",
                  duration: Int = Toast.LENGTH_SHORT,
@@ -108,6 +109,8 @@ inline fun toast(context: Context,
     toast.show()
 }
 ```
+
+Example of using the function above (with simple DSL syntax for making the toast).
 
 ```kotlin
 toast(fragment.getParentActivity()) {
