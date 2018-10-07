@@ -47,6 +47,7 @@ fun <T> List<T>.filter(allow: (T) -> Boolean): List<T>{
     return newList;
 }
 ```
+## Example 1
 Here's the sophisticated version of this leveraging Extension Function Expressions!
 [Run the code in the Kotlin playground](https://play.kotlinlang.org/#eyJ2ZXJzaW9uIjoiMS4zLVJDIiwicGxhdGZvcm0iOiJqYXZhIiwiYXJncyI6IiIsIm5vbmVNYXJrZXJzIjp0cnVlLCJ0aGVtZSI6ImlkZWEiLCJmb2xkZWRCdXR0b24iOnRydWUsInJlYWRPbmx5IjpmYWxzZSwiY29kZSI6ImZ1biBtYWluKCkge1xuICAgIHZhbCBkYXRhID0gbGlzdE9mKFwibW9ua2V5XCIsIFwiZG9ua2V5XCIsIFwiYmFuYW5hXCIsIFwiYXBwbGVcIilcbiAgICBwcmludGxuKGRhdGEuZmlsdGVyeyBzdGFydHNXaXRoKFwibVwiKX0gKVxufVxuXG5mdW4gPFQ+IExpc3Q8VD4uZmlsdGVyKGFsbG93OiBULigpIC0+IEJvb2xlYW4pOiBMaXN0PFQ+e1xuICAgIHZhbCBuZXdMaXN0ID0gQXJyYXlMaXN0PFQ+KClcbiAgICBmb3IoIGl0ZW0gaW4gdGhpcyApe1xuICAgICAgICBpZiAoaXRlbS5hbGxvdygpKSB7IG5ld0xpc3QuYWRkKGl0ZW0pIH1cbiAgICB9XG4gICAgcmV0dXJuIG5ld0xpc3Q7XG59In0=).
 
@@ -73,3 +74,30 @@ Notes:
 1. Since `allow()` is an extension function of `T`, `this` is passed to it, which in this case is a `String`.
 
 1. Given the change above, the `if (item.allow()) { newList.add(item) }` statement is used instead of `if (allow(item)) { newList.add(item) }` (in the unsophisticated eg). 
+
+## Example 2
+
+```kotlin
+inline fun snack(view: View,
+                 text: String = "",
+                 duration: Int = Snackbar.LENGTH_SHORT,
+                 functor: Snackbar.() -> Unit) {
+    val snackbar: Snackbar = Snackbar.make(view, text, duration)
+    snackbar.functor()
+    snackbar.show()
+}
+```
+
+## Example 3
+
+```kotlin
+
+inline fun toast(context: Context,
+                 text: String = "",
+                 duration: Int = Toast.LENGTH_SHORT,
+                 functor: Toast.() -> Unit) {
+    val toast: Toast = Toast.makeText(context, text, duration)
+    toast.functor()
+    toast.show()
+}
+```
