@@ -124,4 +124,4 @@ snack(fragmentContainer) {
 
 ## Example 4
 
-This is an example of a [non local return](https://www.geeksforgeeks.org/insertion-sort/) for an extension function w/ lambdas.
+This is an example of a [non local return, Kotlin in Action, Ch 8](https://livebook.manning.com#!/book/kotlin-in-action/chapter-8/point-3290-152-152-0) for an extension function w/ lambdas.
