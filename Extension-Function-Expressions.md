@@ -140,3 +140,13 @@ public inline fun <T : AutoCloseable?, R> T.use(block: (T) -> R): R {
     }
 }
 ```
+
+Example of using this.
+
+```kotlin
+fun readFirstLineFromFile(path: String): String {
+    BufferedReader(FileReader(path)).use { br -> 
+        return br.readLine()            
+    }
+}
+```
