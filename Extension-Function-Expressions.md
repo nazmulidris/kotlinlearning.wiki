@@ -16,7 +16,7 @@ run {
             }
     calc(1, 2, plusPlugin)
     calc(10, 5, minusPlugin)
-    "calculator"
+    "complex-calculator-example"
 }
 ```
 
