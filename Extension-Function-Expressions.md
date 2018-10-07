@@ -121,3 +121,7 @@ snack(fragmentContainer) {
     duration = Snackbar.LENGTH_SHORT
 }
 ```
+
+## Example 4
+
+This is an example of a [non local return](https://www.geeksforgeeks.org/insertion-sort/) for an extension function w/ lambdas.
