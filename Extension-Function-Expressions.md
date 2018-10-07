@@ -124,7 +124,7 @@ snack(fragmentContainer) {
 
 ## Example 4
 
-This is an example of a [non local return, Kotlin in Action, Ch 8](https://livebook.manning.com#!/book/kotlin-in-action/chapter-8/point-3290-152-152-0) for an extension function w/ lambdas.
+This is an example of a [non local return, Kotlin in Action, Ch 8](https://livebook.manning.com#!/book/kotlin-in-action/chapter-8/point-3290-152-152-0) for an extension function w/ lambdas. When the return executes in the lambda, it returns from the function that the lambda was enclosed it (not just the lambda block itself).
 
 ```kotlin
 public inline fun <T : AutoCloseable?, R> T.use(block: (T) -> R): R {
