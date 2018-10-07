@@ -125,3 +125,18 @@ snack(fragmentContainer) {
 ## Example 4
 
 This is an example of a [non local return, Kotlin in Action, Ch 8](https://livebook.manning.com#!/book/kotlin-in-action/chapter-8/point-3290-152-152-0) for an extension function w/ lambdas.
+
+```kotlin
+public inline fun <T : AutoCloseable?, R> T.use(block: (T) -> R): R {
+    var exception: Throwable? = null
+    try {
+        return block(this)
+    } catch (e: Throwable) {
+        exception = e
+        throw e
+    } finally {
+        try { this.close() }
+        catch(closeException: Throwable){exception?.addSuppressed(closeException)}
+    }
+}
+```
